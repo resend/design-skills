@@ -42,15 +42,16 @@ design-skills/
 │   └── references/
 │       ├── components.md
 │       ├── design-tokens.md
-│       ├── patterns.md
+│       ├── component-conventions.md # CVA/compound-component code conventions
 │       ├── patterns/
-│       │   └── README.md # Documented UI composition patterns
+│       │   └── README.md # Documented UI composition patterns (concept, not code conventions above)
 │       ├── heuristics.md # Index of Resend UX heuristics
 │       └── heuristics/   # One file per heuristic (dialog vs stepper, etc.)
 ├── design-audit/
 │   ├── SKILL.md          # Design audit skill
 │   └── references/
-│       ├── rubric.md
+│       ├── rubric.md     # Index of rubric/ + merged rule/pattern/heuristic table
+│       ├── rubric/       # One file per audit category
 │       ├── report-format.md
 │       └── linear-delivery.md
 ├── marketing-pages/

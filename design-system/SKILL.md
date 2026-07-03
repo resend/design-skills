@@ -99,6 +99,6 @@ Resend's UX heuristics live in `design-system/references/heuristics.md` and the 
 For detailed documentation, load these as needed:
 - `design-system/references/components.md` — Full component catalog with all props and usage
 - `design-system/references/design-tokens.md` — Colors, typography, shadows, animations
-- `design-system/references/patterns.md` — Component patterns: CVA variants, compound components, asChild / slot system
+- `design-system/references/component-conventions.md` — Code conventions: CVA variants, compound components, asChild / slot system (not the same as "patterns" below)
 - `design-system/references/patterns/README.md` — Documented UI composition patterns and scaffolding guide
 - `design-system/references/heuristics.md` — Index of Resend's UX heuristics (dialog-vs-stepper, disable-vs-hide, API-first, etc.)

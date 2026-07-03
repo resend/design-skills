@@ -1,6 +1,6 @@
 ---
 name: design-audit
-description: Audit the Resend dashboard for design system alignment. Routes here when a user says "audit design", "design alignment", "dashboard design audit", or when triggered by the scheduled weekly routine.
+description: Audit the Resend dashboard for design system alignment. Routes here when a user says "audit design", "design alignment", "dashboard design audit", asks about undocumented components or design violations, or when triggered by the scheduled weekly routine.
 metadata:
   author: resend
   version: "1.0.1"
@@ -9,12 +9,6 @@ metadata:
 # Design Audit Skill
 
 Audits `src/app/(dashboard)*` for design system compliance and `src/ui/` for documentation coverage. Reports findings without modifying any source files or opening PRs.
-
-## When to invoke
-
-- User says "audit design", "run design audit", "dashboard design alignment"
-- The scheduled Monday routine fires this skill
-- User asks about undocumented components or design violations
 
 ## How to run the audit
 
@@ -31,14 +25,7 @@ Audits `src/app/(dashboard)*` for design system compliance and `src/ui/` for doc
 
 ### Step 2 — Run rubric checks
 
-Follow `references/rubric.md` exactly. Run all categories:
-1. Missing documentation
-2. Component substitution violations
-3. Token misuse
-4. Deprecated component usage
-5. Pattern candidates
-6. Rubric candidates (implicit — note systemic issues not covered by any rule)
-7. Copy & brand voice
+Read `references/rubric.md` for the category index, then run every category listed there by following its linked file under `references/rubric/` exactly.
 
 Cross-reference the `resend-design-system` skill to verify whether a DS primitive exists for a flagged use case before marking it a violation.
 
@@ -55,6 +42,7 @@ Follow `references/linear-delivery.md` to file or update the Linear issue. Befor
 ## References
 
 Load these when running the audit:
-- `design-audit/references/rubric.md` — what counts as a violation and how to detect it
+- `design-audit/references/rubric.md` — category index + the merged rule/pattern/heuristic table
+- `design-audit/references/rubric/` — one file per category with what counts as a violation and how to detect it
 - `design-audit/references/report-format.md` — exact JSON + markdown report structure
 - `design-audit/references/linear-delivery.md` — Linear MCP playbook for filing the issue

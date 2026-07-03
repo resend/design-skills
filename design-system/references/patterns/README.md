@@ -28,3 +28,5 @@ When the `design-audit` skill identifies pattern candidates, the design team rev
 The `design-audit` rubric (category 5) uses `documented-patterns.json` to decide whether a detected composition is already documented. If the name is NOT in `documented-patterns.json`, the composition is reported as a pattern candidate — not a violation.
 
 Files in this directory serve as the prose reference when Claude is asked "what pattern applies to X?".
+
+For a single merged list combining patterns with `design-audit`'s rules and `design-system`'s heuristics, see the index table at the top of [`design-audit/references/rubric.md`](../../../design-audit/references/rubric.md).
