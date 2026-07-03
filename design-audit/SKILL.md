@@ -3,7 +3,7 @@ name: design-audit
 description: Audit the Resend dashboard for design system alignment. Routes here when a user says "audit design", "design alignment", "dashboard design audit", asks about undocumented components or design violations, or when triggered by the scheduled weekly routine.
 metadata:
   author: resend
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Design Audit Skill

@@ -3,7 +3,7 @@ name: resend-design-skills
 description: Use when needing Resend design resources. Routes to brand guidelines, visual identity, UI components, design tokens, and marketing page patterns.
 metadata:
   author: resend
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Design Skills

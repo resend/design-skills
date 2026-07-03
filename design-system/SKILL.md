@@ -3,7 +3,7 @@ name: resend-design-system
 description: Use when building or modifying UI in the Resend codebase. Provides component APIs, variant options, design tokens, composition patterns for all src/ui/ primitives, and the Resend heuristics for UX decisions like dialog-vs-stepper or disable-vs-hide.
 metadata:
   author: resend
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Resend Design System
