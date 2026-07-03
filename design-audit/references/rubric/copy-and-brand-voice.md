@@ -1,4 +1,4 @@
-# Category 7 — Copy & brand voice
+# Copy & brand voice
 
 **Scope:** `src/app/(dashboard)*/**/*.tsx`
 

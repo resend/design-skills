@@ -1,4 +1,4 @@
-# Category 1 — Missing documentation
+# Missing documentation
 
 **Scope:** `src/ui/` top-level `.tsx` files (not subdirectories like `icons/`)
 

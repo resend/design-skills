@@ -1,4 +1,4 @@
-# Category 3 — Token misuse
+# Token misuse
 
 **Scope:** `src/app/(dashboard)*/**/*.tsx` and `src/components/**/*.tsx`
 

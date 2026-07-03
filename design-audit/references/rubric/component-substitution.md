@@ -1,4 +1,4 @@
-# Category 2 — Component substitution
+# Component substitution
 
 **Scope:** `src/app/(dashboard)*/**/*.tsx` and `src/components/**/*.tsx`
 

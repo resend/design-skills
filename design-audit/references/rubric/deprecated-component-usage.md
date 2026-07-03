@@ -1,4 +1,4 @@
-# Category 4 — Deprecated component usage
+# Deprecated component usage
 
 **Scope:** `src/app/(dashboard)*/**/*.tsx`
 

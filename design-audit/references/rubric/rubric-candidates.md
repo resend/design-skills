@@ -1,4 +1,4 @@
-# Category 6 — Rubric candidates
+# Rubric candidates
 
 **Scope:** Everything observed during the full audit run.
 
@@ -12,7 +12,7 @@ A rubric candidate is a recurring misuse or anti-pattern that appears in ≥ 3 d
 - A heuristic from `design-system/references/heuristics/` repeatedly drifted from (e.g. dialogs used where steppers fit, hidden controls where disabling would be clearer, columns shown that are mostly empty). Cite the heuristic file as the `design_ref` and frame the candidate as a recurring judgment call, not a hard violation.
 
 **How to identify:**
-1. While running categories 1–5, note anything that feels like a systemic problem but doesn't fit an existing rule
+1. While running the other categories, note anything that feels like a systemic problem but doesn't fit an existing rule
 2. Look for it in at least 3 files before flagging — one-offs are noise
 3. Confirm it's not already covered by an existing rule ID
 

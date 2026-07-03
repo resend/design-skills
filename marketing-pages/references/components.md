@@ -95,5 +95,5 @@ import { cn } from '@/lib/cn';
 
 - `src/ui/button` → use `src/website/button`
 - `src/ui/text` → use `src/website/text`
-- `src/ui/heading` (if exists) → use `src/website/heading`
+- `src/ui/heading` → use `src/website/heading`
 - Dashboard layout components (`DashboardShell`, `Sidebar`, etc.)

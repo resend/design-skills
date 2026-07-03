@@ -3,7 +3,7 @@ name: design-audit
 description: Audit the Resend dashboard for design system alignment. Routes here when a user says "audit design", "design alignment", "dashboard design audit", asks about undocumented components or design violations, or when triggered by the scheduled weekly routine.
 metadata:
   author: resend
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Design Audit Skill
@@ -29,7 +29,7 @@ Read `references/rubric.md` for the category index, then run every category list
 
 Cross-reference the `resend-design-system` skill to verify whether a DS primitive exists for a flagged use case before marking it a violation.
 
-For judgment-based findings (e.g. "this dialog should probably be a stepper", "this column is mostly empty", "this disabled button has no explanation"), cite the relevant file under `design-system/references/heuristics/` as the `design_ref`. Heuristics are guidelines, not rules — phrase the finding as a suggestion, not a violation, and route it to Category 6 (rubric candidates) when there is no existing rule to cite.
+For judgment-based findings (e.g. "this dialog should probably be a stepper", "this column is mostly empty", "this disabled button has no explanation"), cite the relevant file under `design-system/references/heuristics/` as the `design_ref`. Heuristics are guidelines, not rules — phrase the finding as a suggestion, not a violation, and route it to the rubric candidates category when there is no existing rule to cite.
 
 ### Step 3 — Build the report
 

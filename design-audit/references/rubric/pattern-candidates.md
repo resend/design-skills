@@ -1,4 +1,4 @@
-# Category 5 — Pattern candidates
+# Pattern candidates
 
 **Scope:** `src/app/(dashboard)*/**/*.tsx`
 
