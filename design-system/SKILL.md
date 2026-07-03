@@ -3,7 +3,7 @@ name: resend-design-system
 description: Use when building or modifying UI in the Resend codebase. Provides component APIs, variant options, design tokens, composition patterns for all src/ui/ primitives, and the Resend heuristics for UX decisions like dialog-vs-stepper or disable-vs-hide.
 metadata:
   author: resend
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Resend Design System
@@ -82,23 +82,11 @@ export function DeleteDialog() {
 }
 ```
 
-## Patterns
-
-Documented UI patterns live in `design-system/references/patterns/`. A pattern is a composition of `src/ui/` primitives repeated across ≥ 3 dashboard files. When asked "what pattern applies to X?", load `design-system/references/patterns/README.md` first, then check `src/app/(internal)/design/_common/documented-patterns.json` to see what is currently documented.
-
-The `design-audit` skill (see `design-audit/SKILL.md`) uses this directory when deciding whether a detected composition is already a documented pattern or a new candidate.
-
-## Heuristics
-
-Resend's UX heuristics live in `design-system/references/heuristics.md` and the files under `heuristics/`. They cover decisions — *which* pattern fits this task — rather than how to build a primitive. Load them when choosing between dialog/stepper/full-screen/drawer, deciding whether to disable or hide a control, picking an error surface, etc.
-
-**Heuristics are guidelines, not strict rules.** If a screen has a real reason to deviate, that's allowed; escalate to `@design` when unsure.
-
 ## References
 
 For detailed documentation, load these as needed:
 - `design-system/references/components.md` — Full component catalog with all props and usage
 - `design-system/references/design-tokens.md` — Colors, typography, shadows, animations
-- `design-system/references/patterns.md` — Component patterns: CVA variants, compound components, asChild / slot system
-- `design-system/references/patterns/README.md` — Documented UI composition patterns and scaffolding guide
-- `design-system/references/heuristics.md` — Index of Resend's UX heuristics (dialog-vs-stepper, disable-vs-hide, API-first, etc.)
+- `design-system/references/component-conventions.md` — Code conventions: CVA variants, compound components, asChild / slot system
+- `design-system/references/patterns/README.md` — Documented UI composition patterns (compositions of primitives, not code conventions). Load when asked "what pattern applies to X?"
+- `design-system/references/heuristics.md` — Index of UX heuristics: *which* pattern fits a task (dialog vs stepper, disable vs hide, error surfaces, etc.). Guidelines, not rules — escalate to `@design` when a screen has reason to deviate

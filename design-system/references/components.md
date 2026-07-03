@@ -15,8 +15,10 @@ import { Button } from '@/ui/button';
 | `size` | `'1' \| '2'` | `'2'` |
 | `state` | `'normal' \| 'disabled' \| 'loading'` | — |
 | `iconLeft` / `iconRight` | `ReactElement` | — |
-| `shortcut` | `string \| [string, string]` | — | Use `SHORTCUTS_VALUES` constants from `@/ui/kbd`, never hardcoded glyphs |
+| `shortcut` | `string \| [string, string]` | — |
 | `asChild` | `boolean` | `false` |
+
+For `shortcut`, use `SHORTCUTS_VALUES` constants from `@/ui/kbd`, never hardcoded glyphs.
 
 ## IconButton
 

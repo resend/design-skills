@@ -1,6 +1,9 @@
 ---
 name: marketing-pages
 description: Use when creating, updating, editing, or deleting marketing/public pages in the Resend codebase. Covers page structure, component reuse rules, and the distinction between public and product design systems.
+metadata:
+  author: resend
+  version: "1.0.0"
 ---
 
 ## Scope

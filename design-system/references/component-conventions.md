@@ -1,4 +1,6 @@
-# Component Patterns
+# Component Conventions
+
+Code-level conventions for building `src/ui/` primitives (CVA, compound components, slot system). For documented UI *compositions* (empty state, confirm dialog, etc.), see `patterns/README.md` instead — different concept, same-sounding name.
 
 ## CVA (Class Variance Authority)
 
@@ -120,7 +122,7 @@ The `state` prop is self-sufficient — it handles visuals and interaction in on
 </IconButton>
 ```
 
-Rule: `use-state-prop` (see design-audit rubric Category 2).
+Rule: `use-state-prop` (see `design-audit/references/rubric/component-substitution.md`).
 
 ## Shared Styling
 

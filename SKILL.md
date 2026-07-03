@@ -2,8 +2,8 @@
 name: resend-design-skills
 description: Use when needing Resend design resources. Routes to brand guidelines, visual identity, UI components, design tokens, and marketing page patterns.
 metadata:
-    author: resend
-    version: "1.0.0"
+  author: resend
+  version: "1.0.1"
 ---
 
 # Design Skills
@@ -12,25 +12,16 @@ A collection of design-related skills for Claude Code.
 
 ## Available Skills
 
-| Skill | Description | Path |
-|-------|-------------|------|
-| `resend-brand` | Applies Resend's brand colors, typography, and visual identity to marketing materials and artifacts | [brand-guidelines/SKILL.md](brand-guidelines/SKILL.md) |
-| `resend-design-system` | UI component APIs, design tokens, and composition patterns for building product UI in the Resend codebase | [design-system/SKILL.md](design-system/SKILL.md) |
-| `marketing-pages` | Page structure, component reuse rules, and public primitives for creating/editing marketing pages in `src/app/(website)/` | [marketing-pages/SKILL.md](marketing-pages/SKILL.md) |
-| `design-audit` | Audits the Resend dashboard for design system alignment — missing docs, component substitution, token misuse, deprecated usage, and pattern candidates | [design-audit/SKILL.md](design-audit/SKILL.md) |
-
-## When to use which skill
-
-- **`resend-brand`** — Marketing pages, social graphics, presentations, documents, and any external-facing visual content
-- **`resend-design-system`** — Product UI, `src/ui/` components, design tokens, code patterns, and the [Resend heuristics](design-system/references/heuristics.md) for UX decisions (dialog vs stepper, disable vs hide, error surfaces, etc.) inside the Resend codebase
-- **`marketing-pages`** — Creating, updating, or deleting marketing pages in `src/app/(website)/`, including page structure, public primitives, and SEO metadata
-- **`design-audit`** — "Audit design", "design alignment", "dashboard design audit", or the scheduled Monday routine
+| Skill | Use for | Path |
+|-------|---------|------|
+| `resend-brand` | Brand colors, typography, logos, and visual identity — marketing materials, social graphics, presentations, and any external-facing content | [brand-guidelines/SKILL.md](brand-guidelines/SKILL.md) |
+| `resend-design-system` | Product UI in the Resend codebase — `src/ui/` component APIs, design tokens, code patterns, and UX heuristics (dialog vs stepper, disable vs hide, error surfaces, etc.) | [design-system/SKILL.md](design-system/SKILL.md) |
+| `marketing-pages` | Creating, updating, or deleting marketing pages in `src/app/(website)/` — page structure, public primitives, SEO metadata | [marketing-pages/SKILL.md](marketing-pages/SKILL.md) |
+| `design-audit` | "Audit design", "design alignment", "dashboard design audit", or the scheduled Monday routine — checks the dashboard for design system violations | [design-audit/SKILL.md](design-audit/SKILL.md) |
 
 ## Structure
 
-Each skill lives in its own folder with a `SKILL.md` file that defines:
-- Frontmatter with `name` and `description`
-- Guidelines, rules, and reference material
+Each skill is a folder with a `SKILL.md` (frontmatter + guidelines) and optional `references/`.
 
 ```
 design-skills/
@@ -42,15 +33,16 @@ design-skills/
 │   └── references/
 │       ├── components.md
 │       ├── design-tokens.md
-│       ├── patterns.md
+│       ├── component-conventions.md # CVA/compound-component code conventions
 │       ├── patterns/
-│       │   └── README.md # Documented UI composition patterns
+│       │   └── README.md # Documented UI composition patterns (concept, not code conventions above)
 │       ├── heuristics.md # Index of Resend UX heuristics
 │       └── heuristics/   # One file per heuristic (dialog vs stepper, etc.)
 ├── design-audit/
 │   ├── SKILL.md          # Design audit skill
 │   └── references/
-│       ├── rubric.md
+│       ├── rubric.md     # Index of rubric/ + merged rule/pattern/heuristic table
+│       ├── rubric/       # One file per audit category
 │       ├── report-format.md
 │       └── linear-delivery.md
 ├── marketing-pages/
